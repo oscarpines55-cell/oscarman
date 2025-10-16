@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UFT-8">
+    <meta name="description" content="This is a description of the html file">
+    <meta name="robots" content="index,follow">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MI PERFIL</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Hola mundo soy Oscar</h1>    
+    <img src="assets/Spiderimage.jpg">
+    
+    <img src="https://i.kym-cdn.com/entries/icons/original/000/003/231/dancing-spiderman.gif">
+    <p>Soy un gran fan del Superhéroe Spider-Man :v</p>
+        <form> 
+        <label>Nombre</label>
+        <input />
+        <label>Escribe algún dato de Spider-Man</label>
+        <input type="password"/>
+    </form>
+    <div class="container"> Caja Padre</div>
+    <div class="container2"> Caja Padre</div>
+    <div class="container3"> Caja Padre</div>
+    <div class="main-container">
+        <div class="children-1">
+            <p>Hola Mundo soy el hijo 1</p>
+        </div>
+        <div class="children-2">
+            <p>Hola Mundo soy el hijo 2</p>
+        </div>
+        <div class="children-3">
+            <p>Hola Mundo soy el hijo 3</p>
+        </div>
+    </div>
+     <div class= "container-2"> Caja Madre </div>
+     <div class="main-container2">
+        <div class="Kid-1">
+            <p>Hola Mundo soy la caja padre 1</p>
+        </div>
+        <div class="Kid-2">
+            <p>Hola Mundo soy la caja padre 2</p>
+        </div>
+        <div class="Kid-3">
+            <p>Hola Mundo soy la caja padre 3</p>
+        </div>
+     </div>
+</body>
+
+<script>
+function pedir_pizza(ingrediente) {
+    const ingredientes_pizza = ['Pizza', 'Hot Dog', 'Hamburguesa'];
+
+    if (ingredientes_pizza.includes(ingrediente)) {
+        return new Promise((resolve, reject) => {
+            setTimeout(() => {
+                resolve('Pizza lista con ' + ingrediente);
+            }, 3000);
+        });
+    } else {
+        return Promise.reject('No tenemos esos ingredientes');
+    }
+}
+ 
+pedir_pizza('Pizza')
+    .then(resultado => console.log(resultado))
+    .catch(error => console.log(error));
+
+        
+</script>
+
+</html> 
